@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10291f">
+
+  <meta name="description" content="Te invitamos a celebrar los XV años de Mile. Una noche mágica llena de recuerdos inolvidables.">
+
+  <title>Los XV años de Mile | GLAM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="glam.css">
+</head>
+
+<body>
+
+  <!-- PANTALLA DE CARGA -->
+  <div class="page-loader" id="pageLoader">
+    <span class="loader-gem">✧</span>
+    <p>Una noche mágica te espera</p>
+    <span class="loader-line"></span>
+  </div>
+
+  <!-- MÚSICA -->
+  <button class="music-button" id="musicButton" aria-label="Activar música">♫</button>
+
+  <audio id="backgroundMusic" src="musica.mp3" loop preload="none"></audio>
+
+  <!-- PORTADA -->
+  <header class="hero" id="inicio">
+
+    <div class="forest-overlay"></div>
+
+    <div class="floating-particles" aria-hidden="true"></div>
+
+    <div class="hero-frame" aria-hidden="true"></div>
+
+    <img src="img/flores.png" class="hero-flowers" alt="">
+    <img src="img/diamantes.png" class="hero-diamonds" alt="">
+
+    <div class="hero-content">
+
+      <p class="hero-pretitle reveal">UNA NOCHE MÁGICA</p>
+
+      <div class="hero-title-wrap reveal">
+        <h1>Escucha mi canción</h1>
+        <span class="gold-line"></span>
+      </div>
+
+      <p class="hero-invitation reveal">Mis XV años</p>
+
+      <h2 class="hero-name reveal">Mile</h2>
+
+      <p class="hero-date reveal">05 · 12 · 2026</p>
+
+      <div class="hero-flourish">✧ ❧ ✧</div>
+
+      <p class="hero-scroll">DESLIZA PARA DESCUBRIR</p>
+      <span class="scroll-arrow">⌄</span>
+
+    </div>
+
+    <div class="merida-container">
+      <img
+        src="img/merida.png"
+        class="merida-character"
+        alt="Ilustración de Mérida"
+      >
+    </div>
+
+    <div class="hero-bottom-glow"></div>
+
+  </header>
+
+  <main>
+
+    <!-- PRESENTACIÓN -->
+    <section class="intro-section section reveal">
+
+      <div class="section-frame" aria-hidden="true"></div>
+
+      <img src="img/flores.png" class="section-flower flower-top" alt="">
+
+      <p class="eyebrow">UN DÍA PARA RECORDAR</p>
+
+      <h2 class="script-title">Mi historia comienza...</h2>
+
+      <div class="gem-divider">✧ ◆ ✧</div>
+
+      <p class="intro-text">
+        Hoy comienza una nueva etapa en mi vida. El tiempo ha tejido
+        recuerdos entre risas, abrazos y sueños, y me ha traído hasta
+        este momento, donde la niña que fui se despide suavemente para
+        dar paso a la joven que empieza a soñar con el mañana.
+      </p>
+
+      <p class="intro-text">
+        Quiero escribir este primer recuerdo junto a las personas
+        que hacen especiales mis momentos.
+      </p>
+
+      <div class="parents-block">
+
+        <p>
+          Con la bendición de Dios y el amor infinito de mis padres
+        </p>
+
+        <h3>Fernando Pérez</h3>
+
+        <span class="ampersand">&</span>
+
+        <h3>Miriam Cayo</h3>
+
+      </div>
+
+      <p class="invitation-highlight">
+        Tengo el honor de invitarte a celebrar mis 15 años.
+      </p>
+
+      <img src="img/flores.png" class="section-flower flower-bottom" alt="">
+
+      <span class="section-corner corner-one">✧</span>
+      <span class="section-corner corner-two">✧</span>
+
+    </section>
+
+    <!-- CUENTA REGRESIVA Y CALENDARIO -->
+    <section class="countdown-section section reveal">
+
+      <div class="section-frame dark-frame" aria-hidden="true"></div>
+
+      <div class="firefly-layer" aria-hidden="true"></div>
+
+      <p class="eyebrow">LA MAGIA ESTÁ POR COMENZAR</p>
+
+      <h2 class="script-title">Cuenta regresiva</h2>
+
+      <div class="countdown" id="countdown">
+
+        <div class="count-item">
+          <span id="days">00</span>
+          <small>DÍAS</small>
+        </div>
+
+        <div class="count-item">
+          <span id="hours">00</span>
+          <small>HORAS</small>
+        </div>
+
+        <div class="count-item">
+          <span id="minutes">00</span>
+          <small>MINUTOS</small>
+        </div>
+
+        <div class="count-item">
+          <span id="seconds">00</span>
+          <small>SEGUNDOS</small>
+        </div>
+
+      </div>
+
+      <p class="countdown-note">
+        Cada segundo nos acerca a una noche inolvidable.
+      </p>
+
+      <div class="calendar-ornament">✧</div>
+
+      <!-- CALENDARIO ELEGANTE -->
+      <div class="elegant-calendar">
+
+        <div class="calendar-top-ornament">✧ ❧ ✧</div>
+
+        <div class="calendar-heading">
+          <span>✧</span>
+          <h3>Diciembre</h3>
+          <span>✧</span>
+        </div>
+
+        <p class="calendar-year">DOS MIL VEINTISÉIS</p>
+
+        <div class="calendar-grid">
+
+          <span class="calendar-day">L</span>
+          <span class="calendar-day">M</span>
+          <span class="calendar-day">M</span>
+          <span class="calendar-day">J</span>
+          <span class="calendar-day">V</span>
+          <span class="calendar-day">S</span>
+          <span class="calendar-day">D</span>
+
+          <span class="empty"></span>
+          <span>1</span>
+          <span>2</span>
+          <span>3</span>
+          <span>4</span>
+          <span class="calendar-special">5</span>
+          <span>6</span>
+
+          <span>7</span>
+          <span>8</span>
+          <span>9</span>
+          <span>10</span>
+          <span>11</span>
+          <span>12</span>
+          <span>13</span>
+
+          <span>14</span>
+          <span>15</span>
+          <span>16</span>
+          <span>17</span>
+          <span>18</span>
+          <span>19</span>
+          <span>20</span>
+
+          <span>21</span>
+          <span>22</span>
+          <span>23</span>
+          <span>24</span>
+          <span>25</span>
+          <span>26</span>
+          <span>27</span>
+
+          <span>28</span>
+          <span>29</span>
+          <span>30</span>
+          <span>31</span>
+          <span class="empty"></span>
+          <span class="empty"></span>
+          <span class="empty"></span>
+
+        </div>
+
+        <div class="calendar-event">
+
+          <span class="calendar-star">✧</span>
+
+          <p>SÁBADO 05 DE DICIEMBRE</p>
+
+          <h4>Los XV años de Mile</h4>
+
+          <span class="calendar-hour">16:00 HRS.</span>
+
+        </div>
+
+        <div class="calendar-bottom-ornament">✧ ❧ ✧</div>
+
+      </div>
+
+      <button class="outline-button" id="calendarButton" type="button">
+        ✧ AGREGAR A MI CALENDARIO
+      </button>
+
+    </section>
+
+    <!-- RECEPCIÓN -->
+    <section class="reception-section section reveal" id="recepcion">
+
+      <div class="section-frame" aria-hidden="true"></div>
+
+      <p class="eyebrow">EL GRAN DÍA</p>
+
+      <h2 class="script-title">La recepción</h2>
+
+      <div class="gem-divider">✧ ◆ ✧</div>
+
+      <div class="venue-card">
+
+        <span class="venue-symbol">♛</span>
+
+        <p class="venue-label">FECHA</p>
+
+        <h3>Sábado 5 de diciembre de 2026</h3>
+
+        <span class="venue-divider"></span>
+
+        <p class="venue-label">HORA</p>
+
+        <h3>16:00</h3>
+
+        <span class="venue-divider"></span>
+
+        <p class="venue-label">LUGAR</p>
+
+        <h3>Salón de eventos “Excélsior”</h3>
+
+        <p class="venue-address">
+          Sopocachi, calle Capitán Ravelo N.º 2329
+        </p>
+
+        <p class="venue-reference">
+          Referencia: Universidad Real
+        </p>
+
+        <a
+          class="gold-button"
+          href="https://www.google.com/maps/search/?api=1&query=Salon+de+eventos+Excelsior+Capitan+Ravelo+2329+La+Paz+Bolivia"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          ⌖ CÓMO LLEGAR
+        </a>
+
+      </div>
+
+      <p class="reception-note">
+        Una celebración, muchas emociones y recuerdos que quedarán para siempre.
+      </p>
+
+    </section>
+
+    <!-- DRESS CODE -->
+    <section class="dress-section section reveal">
+
+      <div class="section-frame" aria-hidden="true"></div>
+
+      <p class="eyebrow">UN TOQUE DE ELEGANCIA</p>
+
+      <h2 class="script-title">Dress Code</h2>
+
+      <div class="gem-divider">✧ ◆ ✧</div>
+
+      <div class="dress-icons">
+
+        <!-- VESTIDO -->
+        <div class="dress-item">
+
+          <div class="dress-medallion">
+
+            <svg viewBox="0 0 100 120" class="dress-svg"
+                 xmlns="http://www.w3.org/2000/svg">
+
+              <path d="M40 13 Q50 20 60 13 L57 32
+                       Q63 39 70 48 L86 105
+                       Q50 115 14 105 L30 48
+                       Q37 39 43 32 Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"/>
+
+              <path d="M43 32 Q50 38 57 32"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"/>
+
+              <path d="M30 48 Q50 58 70 48"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.2"/>
+
+              <path d="M25 88 Q50 95 75 88"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1"/>
+
+              <path d="M40 13 L35 5 M60 13 L65 5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"/>
+
+              <path d="M50 64 L53 68 L50 72 L47 68 Z"
+                    fill="currentColor"/>
+
+            </svg>
+
+          </div>
+
+          <span>VESTIDO</span>
+
+        </div>
+
+        <!-- TRAJE -->
+        <div class="dress-item">
+
+          <div class="dress-medallion">
+
+            <svg viewBox="0 0 100 120" class="dress-svg"
+                 xmlns="http://www.w3.org/2000/svg">
+
+              <path d="M34 12 L20 20 L8 48 L25 57
+                       L30 43 L30 108 L70 108
+                       L70 43 L75 57 L92 48
+                       L80 20 L66 12 L57 25
+                       L43 25 Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"/>
+
+              <path d="M34 12 L43 25 L50 39 L57 25 L66 12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"/>
+
+              <path d="M43 25 L50 39 L46 48 L39 32 Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"/>
+
+              <path d="M57 25 L50 39 L54 48 L61 32 Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"/>
+
+              <path d="M50 39 L46 49 L50 67 L54 49 Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"/>
+
+              <path d="M30 72 H42 M58 72 H70"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1"/>
+
+              <circle cx="50" cy="80" r="1.8" fill="currentColor"/>
+
+            </svg>
+
+          </div>
+
+          <span>TRAJE</span>
+
+        </div>
+
+      </div>
+
+      <p class="dress-code-text">Formal - elegante</p>
+
+      <div class="dress-note">
+        <span>✧</span>
+        Se reserva la paleta de color verde para la quinceañera.
+        <span>✧</span>
+      </div>
+
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp-section section reveal" id="confirmacion">
+
+      <img src="img/flores.png" class="rsvp-flower" alt="">
+
+      <p class="eyebrow">TU PRESENCIA ES MI MEJOR REGALO</p>
+
+      <h2 class="script-title">¿Me acompañas?</h2>
+
+      <p class="rsvp-intro">
+        Para mí es muy importante que confirmes tu asistencia.
+      </p>
+
+      <form id="rsvpForm" class="rsvp-form">
+
+        <label for="nombre">Tu nombre completo</label>
+
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          placeholder="Escribe tu nombre"
+          autocomplete="name"
+          required
+        >
+
+        <label for="asistencia">¿Podrás acompañarme?</label>
+
+        <select id="asistencia" name="asistencia" required>
+          <option value="">Selecciona una opción</option>
+          <option value="Sí asistiré">¡Sí, ahí estaré!</option>
+          <option value="No podré asistir">No podré asistir</option>
+        </select>
+
+        <label for="personas">Número de personas</label>
+
+        <select id="personas" name="personas" required>
+          <option value="">Selecciona</option>
+          <option value="1">1 persona</option>
+          <option value="2">2 personas</option>
+          <option value="3">3 personas</option>
+          <option value="4">4 personas</option>
+          <option value="5">5 personas</option>
+        </select>
+
+        <label for="mensaje">Mensaje especial (opcional)</label>
+
+        <textarea
+          id="mensaje"
+          name="mensaje"
+          rows="3"
+          placeholder="Déjame unas palabras..."
+        ></textarea>
+
+        <button type="submit" class="gold-button rsvp-submit">
+          CONFIRMAR ASISTENCIA
+        </button>
+
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+
+      </form>
+
+      <img src="img/diamantes.png" class="rsvp-diamonds" alt="">
+
+    </section>
+
+  </main>
+
+  <!-- CIERRE CINEMATOGRÁFICO -->
+  <footer class="footer">
+
+    <div class="footer-frame" aria-hidden="true"></div>
+
+    <div class="footer-particles" aria-hidden="true"></div>
+
+    <div class="gem-divider">✧ ◆ ✧</div>
+
+    <p class="footer-script">Con cariño,</p>
+
+    <div class="footer-name-wrap">
+      <span class="footer-name-line"></span>
+      <h2 class="footer-name">Mile</h2>
+      <span class="footer-name-line"></span>
+    </div>
+
+    <p class="footer-message">
+      Te esperamos, será una noche llena de recuerdos inolvidables.
+    </p>
+
+    <span class="footer-star">✧</span>
+
+    <small>05 · 12 · 2026</small>
+
+    <p class="footer-last-phrase">
+      Una noche para recordar por siempre
+    </p>
+
+    <div class="glam-credit">
+      INVITACIÓN DISEÑADA POR GLAM – 72514906
+    </div>
+
+  </footer>
+
+  <script src="datos.js"></script>
+  <script src="glam.js"></script>
+
+</body>
+</html>
